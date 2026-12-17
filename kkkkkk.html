@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet dentaire Dr Mekhtiche — Soins & Orthodontie à Médéa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --teal-950: #042f2e;
+      --teal-900: #0f3d3c;
+      --teal-800: #115e59;
+      --teal-700: #0f766e;
+      --teal-600: #0d9488;
+      --teal-100: #ccfbf1;
+      --teal-50: #f0fdfa;
+      --ivory: #fbfdfb;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --line-soft: #f1f5f9;
+      --gold: #d97706;
+      --gold-soft: #fef3c7;
+      --fb: #1877f2;
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 18px 40px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 28px 64px rgba(4, 47, 46, 0.16);
+      --r-sm: 10px;
+      --r-md: 18px;
+      --r-lg: 26px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      background: var(--ivory);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.rtl {
+      font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .phone-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    h1, h2, .serif {
+      font-family: 'Fraunces', 'Cairo', serif;
+    }
+
+    body.rtl h1,
+    body.rtl h2,
+    body.rtl .serif {
+      font-family: 'Cairo', 'Fraunces', serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 1.4rem;
+    }
+
+    /* Scroll Progress Bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+      z-index: 250;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal-600), var(--fb));
+      transition: width 0.12s linear;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--teal-950);
+      color: #ecfdf5;
+      font-size: 0.83rem;
+      padding: 0.58rem 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      font-weight: 600;
+    }
+
+    .topbar-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 78px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, var(--teal-700), var(--teal-950));
+      color: var(--surface);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.03em;
+      box-shadow: 0 10px 22px rgba(15, 118, 110, 0.24);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.02rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: var(--teal-700);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.85rem;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .nav-links a:hover {
+      color: var(--teal-700);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.32rem;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.91rem;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--teal-700);
+      color: var(--surface);
+      box-shadow: 0 10px 24px rgba(15, 118, 110, 0.24);
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-800);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--teal-700);
+      color: var(--teal-700);
+    }
+
+    .btn-facebook {
+      background: var(--surface);
+      color: var(--fb);
+      border-color: #bfdbfe;
+    }
+
+    .btn-facebook:hover {
+      background: #eff6ff;
+      border-color: var(--fb);
+    }
+
+    .lang-btn {
+      padding: 0.55rem 0.92rem;
+      border-radius: 10px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--teal-800);
+      font-weight: 800;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--teal-700);
+      background: var(--teal-50);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.25rem 0 3.75rem;
+      background:
+        radial-gradient(circle at 82% 16%, rgba(204, 251, 241, 0.72), transparent 44%),
+        radial-gradient(circle at 12% 85%, rgba(219, 234, 254, 0.45), transparent 42%),
+        linear-gradient(180deg, var(--surface) 0%, var(--ivory) 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.38rem 0.88rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--teal-100);
+      color: var(--teal-800);
+    }
+
+    .pill-gold {
+      background: var(--gold-soft);
+      color: #92400e;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.1rem;
+      color: var(--ink);
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+      margin-bottom: 1.8rem;
+      max-width: 565px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 2.1rem;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: var(--teal-800);
+    }
+
+    .stat-box span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Showcase Card */
+    .showcase-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .showcase-media {
+      position: relative;
+      height: 310px;
+      background: var(--line-soft);
+    }
+
+    .showcase-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-body {
+      padding: 1.35rem 1.5rem;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+    }
+
+    .showcase-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .showcase-top strong {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .fb-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--fb);
+      background: #eff6ff;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .showcase-body p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 4.5rem 0;
+    }
+
+    .section-head {
+      max-width: 650px;
+      margin: 0 auto 2.85rem;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--teal-700);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.7rem, 3.1vw, 2.35rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.65rem;
+    }
+
+    .section-head p {
+      color: var(--ink-soft);
+    }
+
+    /* Specialties */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--teal-600);
+    }
+
+    .service-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--teal-50);
+      border: 1px solid var(--teal-100);
+      color: var(--teal-800);
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.15rem;
+    }
+
+    .service-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+    }
+
+    /* Standards */
+    .band {
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .standards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.3rem;
+    }
+
+    .standard-card {
+      padding: 1.5rem;
+      border-radius: var(--r-md);
+      background: var(--ivory);
+      border: 1px solid var(--line);
+    }
+
+    .standard-card strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--teal-950);
+      margin-bottom: 0.35rem;
+    }
+
+    .standard-card span {
+      font-size: 0.89rem;
+      color: var(--ink-soft);
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stars {
+      color: var(--gold);
+      font-size: 1.05rem;
+      letter-spacing: 2px;
+      margin-bottom: 0.7rem;
+    }
+
+    .review-card p {
+      font-size: 0.93rem;
+      color: var(--ink-soft);
+    }
+
+    .review-meta {
+      margin-top: 1.05rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+    }
+
+    .review-meta span {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    /* Location & Contact */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+
+    .info-panel, .map-panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-panel {
+      padding: 2.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .info-item {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .info-item:last-child {
+      border-bottom: none;
+    }
+
+    .info-item label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .info-item span, .info-item a {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .info-item a.fb-link {
+      color: var(--fb);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: none;
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--teal-950);
+      color: #cbd5e1;
+      padding: 2.4rem 0;
+      font-size: 0.89rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--surface);
+      text-decoration: underline;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      display: none;
+      place-items: center;
+      z-index: 300;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal {
+      background: var(--surface);
+      width: 100%;
+      max-width: 470px;
+      border-radius: var(--r-lg);
+      padding: 1.9rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.15rem;
+    }
+
+    .close-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      border: none;
+      background: var(--line-soft);
+      color: var(--ink-soft);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .field {
+      margin-bottom: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.86rem;
+      color: var(--ink-soft);
+      margin-bottom: 0.35rem;
+    }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 0.72rem 0.88rem;
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    .field input:focus, .field select:focus {
+      outline: none;
+      border-color: var(--teal-700);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      max-width: 410px;
+      background: var(--teal-950);
+      color: var(--surface);
+      padding: 0.95rem 1.25rem;
+      border-radius: 14px;
+      font-size: 0.89rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      display: none;
+      z-index: 350;
+    }
+
+    .toast.show {
+      display: block;
+    }
+
+    .toast a {
+      color: #99f6e4;
+      text-decoration: underline;
+      margin-left: 0.35rem;
+    }
+
+    @media (max-width: 920px) {
+      .nav-links {
+        display: none;
+      }
+      .hero-grid,
+      .location-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress-track">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span data-fr="Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS), Médéa" data-ar="حي عين الكبير (خلف الملعب القديم سي حمدان، أمام مديرية الشباب والرياضة)، المدية">
+        Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS), Médéa
+      </span>
+      <div class="topbar-links">
+        <a href="tel:0553298721"><span class="phone-ltr" dir="ltr">0553 29 87 21</span></a>
+        <a href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">Facebook (@drmekhtiche)</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <div class="brand-mark">DM</div>
+        <div class="brand-text">
+          <strong data-fr="Dr Mekhtiche" data-ar="د. مختيش">Dr Mekhtiche</strong>
+          <span data-fr="Cabinet Dentaire • Médéa" data-ar="عيادة طب الأسنان • المدية">Cabinet Dentaire • Médéa</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#services" data-fr="Spécialités" data-ar="التخصصات">Spécialités</a>
+        <a href="#standards" data-fr="Approche" data-ar="المنهجية">Approche</a>
+        <a href="#reviews" data-fr="Avis" data-ar="التقييمات">Avis</a>
+        <a href="#location" data-fr="Accès & Contact" data-ar="الموقع والتواصل">Accès & Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-btn" id="langToggle">عربي</button>
+        <a class="btn btn-facebook" href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">Facebook</a>
+        <button class="btn btn-primary" onclick="openModal()" data-fr="Prendre RDV" data-ar="حجز موعد">Prendre RDV</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pills">
+            <span class="pill pill-gold"><span class="phone-ltr" dir="ltr">5.0 / 5</span> <span data-fr="sur Google" data-ar="على Google">sur Google</span></span>
+            <span class="pill" data-fr="Cabinet dirigé par une femme" data-ar="عيادة بإدارة طبيبة">Cabinet dirigé par une femme</span>
+            <span class="pill" data-fr="Médéa 26000" data-ar="المدية 26000">Médéa 26000</span>
+          </div>
+
+          <h1 data-fr="Soins dentaires précis et esthétique du sourire à Médéa" data-ar="عناية دقيقة بالأسنان وتجميل الابتسامة في المدية">
+            Soins dentaires précis et esthétique du sourire à Médéa
+          </h1>
+
+          <p data-fr="Le cabinet dentaire Dr Mekhtiche accompagne les enfants et les adultes avec des soins conservateurs, l'orthodontie, la prise en charge des affections buccales et gingivales ainsi que les prothèses fixes." data-ar="تستقبل عيادة طب الأسنان د. مختيش الأطفال والكبار لتقديم علاجات الأسنان، تقويم الأسنان، علاج أمراض الفم واللثة، وتركيب الأسنان الثابتة.">
+            Le cabinet dentaire Dr Mekhtiche accompagne les enfants et les adultes avec des soins conservateurs, l'orthodontie, la prise en charge des affections buccales et gingivales ainsi que les prothèses fixes.
+          </p>
+
+          <div class="hero-cta">
+            <button class="btn btn-primary" onclick="openModal()" data-fr="Demander un rendez-vous" data-ar="طلب حجز موعد">
+              Demander un rendez-vous
+            </button>
+            <a class="btn btn-outline" href="tel:0553298721">
+              <span data-fr="Appeler" data-ar="اتصال">Appeler</span>
+              <span class="phone-ltr" dir="ltr">0553 29 87 21</span>
+            </a>
+            <a class="btn btn-facebook" href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">
+              Page Facebook
+            </a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong><span class="phone-ltr" dir="ltr">5.0 / 5</span></strong>
+              <span data-fr="Évaluation Google Maps" data-ar="تقييم خرائط Google">Évaluation Google Maps</span>
+            </div>
+            <div class="stat-box">
+              <strong><span class="phone-ltr" dir="ltr">08:00</span></strong>
+              <span data-fr="Ouvert dès le samedi" data-ar="يفتح صباح يوم السبت">Ouvert dès le samedi</span>
+            </div>
+            <div class="stat-box">
+              <strong><span class="phone-ltr" dir="ltr">FR / AR</span></strong>
+              <span data-fr="Accueil bilingue" data-ar="استقبال بالفرنسية والعربية">Accueil bilingue</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-media">
+            <img
+              src="watermarked_img_9757222232685913161.jpg"
+              alt="Salle de soins du Cabinet dentaire Dr Mekhtiche à Médéa"
+            />
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-top">
+              <strong data-fr="Cabinet dentaire Dr Mekhtiche — Médéa" data-ar="عيادة طب الأسنان د. مختيش — المدية">
+                Cabinet dentaire Dr Mekhtiche — Médéa
+              </strong>
+              <a class="fb-badge" href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">
+                facebook.com/drmekhtiche
+              </a>
+            </div>
+            <p data-fr="Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS) • Plus Code : 7Q64+F7 Médéa" data-ar="حي عين الكبير (خلف الملعب القديم سي حمدان، أمام مديرية الشباب والرياضة) • رمز الموقع: 7Q64+F7 المدية">
+              Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS) • Plus Code : 7Q64+F7 Médéa
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-fr="Spécialités cliniques" data-ar="التخصصات الطبية">Spécialités cliniques</span>
+          <h2 data-fr="Des soins complets pour enfants et adultes" data-ar="رعاية متكاملة للأطفال والكبار">Des soins complets pour enfants et adultes</h2>
+          <p data-fr="Chaque consultation débute par un échange clair afin de proposer le soin le plus adapté à votre situation." data-ar="تبدأ كل استشارة بتشخيص واضح لتحديد العلاج الأنسب لحالتك.">
+            Chaque consultation débute par un échange clair afin de proposer le soin le plus adapté à votre situation.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-num"><span class="phone-ltr" dir="ltr">01</span></div>
+            <h3 data-fr="Orthodontie enfants & adultes" data-ar="تقويم الأسنان للأطفال والكبار">Orthodontie enfants & adultes</h3>
+            <p data-fr="Correction et alignement progressif des dents pour favoriser l'équilibre fonctionnel et l'harmonie du sourire." data-ar="تقويم وتنسيق الأسنان للأطفال والكبار لتحسين الإطباق والمظهر الجمالي.">
+              Correction et alignement progressif des dents pour favoriser l'équilibre fonctionnel et l'harmonie du sourire.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num"><span class="phone-ltr" dir="ltr">02</span></div>
+            <h3 data-fr="Esthétique dentaire" data-ar="تجميل الأسنان">Esthétique dentaire</h3>
+            <p data-fr="Amélioration de l'éclat, de la teinte et de l'aspect esthétique des dents dans le respect de leur structure." data-ar="تحسين لون وشكل الأسنان والحفاظ على مظهر طبيعي ومتناسق.">
+              Amélioration de l'éclat, de la teinte et de l'aspect esthétique des dents dans le respect de leur structure.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num"><span class="phone-ltr" dir="ltr">03</span></div>
+            <h3 data-fr="Maladies de la bouche & gencives" data-ar="علاج أمراض الفم واللثة">Maladies de la bouche & gencives</h3>
+            <p data-fr="Diagnostic et traitement des inflammations gingivales et affections bucco-dentaires courantes." data-ar="تشخيص وعلاج التهابات اللثة وأمراض الفم والوقاية منها.">
+              Diagnostic et traitement des inflammations gingivales et affections bucco-dentaires courantes.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-num"><span class="phone-ltr" dir="ltr">04</span></div>
+            <h3 data-fr="Soins dentaires & prothèses fixes" data-ar="علاج الأسنان والتركيبات الثابتة">Soins dentaires & prothèses fixes</h3>
+            <p data-fr="Soins conservateurs et réalisation de prothèses fixes durables pour retrouver confort et mastication." data-ar="علاج الأسنان وتركيب الأسنان الثابتة لاستعادة الراحة والوظيفة.">
+              Soins conservateurs et réalisation de prothèses fixes durables pour retrouver confort et mastication.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="standards" class="band">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-fr="Repères du cabinet" data-ar="مميزات العيادة">Repères du cabinet</span>
+          <h2 data-fr="Un cadre serein au cœur de Médéa" data-ar="بيئة علاجية منظمة في قلب المدية">Un cadre serein au cœur de Médéa</h2>
+        </div>
+
+        <div class="standards-grid">
+          <div class="standard-card">
+            <strong data-fr="Communication claire" data-ar="توضيح مباشر">Communication claire</strong>
+            <span data-fr="Explications accessibles sur les options de traitement et les étapes de suivi." data-ar="شرح واضح لخيارات العلاج ومراحل المتابعة.">
+              Explications accessibles sur les options de traitement et les étapes de suivi.
+            </span>
+          </div>
+          <div class="standard-card">
+            <strong data-fr="Prise de contact directe" data-ar="تواصل مباشر">Prise de contact directe</strong>
+            <span data-fr="Appelez le 0553 29 87 21 ou écrivez via la page Facebook officielle." data-ar="اتصل بالرقم 0553 29 87 21 أو راسلنا عبر صفحة الفيسبوك الرسمية.">
+              Appelez le <span class="phone-ltr" dir="ltr">0553 29 87 21</span> ou écrivez via la page Facebook officielle.
+            </span>
+          </div>
+          <div class="standard-card">
+            <strong data-fr="Accès facile à Ain Elkebir" data-ar="موقع سهل الوصول في عين الكبير">Accès facile à Ain Elkebir</strong>
+            <span data-fr="Derrière l'ancien stade Si Hamdane et en face de la DJS, Médéa 26000." data-ar="خلف الملعب القديم سي حمدان وأمام مديرية الشباب والرياضة، المدية 26000.">
+              Derrière l'ancien stade Si Hamdane et en face de la DJS, Médéa 26000.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-fr="Avis vérifiés" data-ar="آراء المرضى">Avis vérifiés</span>
+          <h2><span class="phone-ltr" dir="ltr">5.0 / 5</span> <span data-fr="sur Google Maps" data-ar="على خرائط Google">sur Google Maps</span></h2>
+          <p data-fr="Évaluations 5 étoiles enregistrées sur la fiche Google du cabinet." data-ar="تقييمات 5 نجوم مسجلة على صفحة العيادة في Google.">
+            Évaluations 5 étoiles enregistrées sur la fiche Google du cabinet.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p data-fr="Avis 5 étoiles enregistré sur Google Maps pour le Cabinet dentaire Dr Mekhtiche." data-ar="تقييم 5 نجوم مسجل على خرائط Google لعيادة طب الأسنان د. مختيش.">
+              Avis 5 étoiles enregistré sur Google Maps pour le Cabinet dentaire Dr Mekhtiche.
+            </p>
+            <div class="review-meta">
+              <strong>Patrick Jane</strong>
+              <span>Google Maps</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p data-fr="Avis 5 étoiles enregistré sur Google Maps pour le Cabinet dentaire Dr Mekhtiche." data-ar="تقييم 5 نجوم مسجل على خرائط Google لعيادة طب الأسنان د. مختيش.">
+              Avis 5 étoiles enregistré sur Google Maps pour le Cabinet dentaire Dr Mekhtiche.
+            </p>
+            <div class="review-meta">
+              <strong>Misou Arab</strong>
+              <span>Google Maps</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="location">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-fr="Adresse & réseaux" data-ar="العنوان والتواصل">Adresse & réseaux</span>
+          <h2 data-fr="Venir au cabinet à Médéa" data-ar="زيارة العيادة في المدية">Venir au cabinet à Médéa</h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="info-panel">
+            <div>
+              <div class="info-item">
+                <label data-fr="Adresse" data-ar="العنوان">Adresse</label>
+                <span data-fr="Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS), Médéa 26000" data-ar="حي عين الكبير (خلف الملعب القديم سي حمدان، أمام مديرية الشباب والرياضة DJS)، المدية 26000">
+                  Quartier Ain Elkebir (derrière ancien stade Si Hamdane, devant la DJS), Médéa 26000
+                </span>
+              </div>
+
+              <div class="info-item">
+                <label data-fr="Téléphone" data-ar="الهاتف">Téléphone</label>
+                <a href="tel:0553298721"><span class="phone-ltr" dir="ltr">0553 29 87 21</span></a>
+              </div>
+
+              <div class="info-item">
+                <label data-fr="Facebook officiel" data-ar="صفحة فيسبوك">Facebook officiel</label>
+                <a class="fb-link" href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">
+                  https://www.facebook.com/drmekhtiche
+                </a>
+              </div>
+
+              <div class="info-item">
+                <label data-fr="Horaires & repère" data-ar="المواعيد والرمز">Horaires & repère</label>
+                <span data-fr="Ouvert dès 8h00 le samedi • Plus Code : 7Q64+F7 Médéa" data-ar="يفتح الساعة 8:00 صباحاً يوم السبت • رمز الموقع: 7Q64+F7 المدية">
+                  Ouvert dès 8h00 le samedi • Plus Code : <span class="phone-ltr" dir="ltr">7Q64+F7</span> Médéa
+                </span>
+              </div>
+            </div>
+
+            <div class="action-row">
+              <a class="btn btn-primary" href="tel:0553298721" data-fr="Appeler maintenant" data-ar="اتصل الآن">Appeler maintenant</a>
+              <a class="btn btn-facebook" href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">Facebook</a>
+              <a
+                class="btn btn-outline"
+                href="https://www.google.com/maps/place/Cabinet+dentaire+Dr+Mekhtiche/@36.2611387,2.7452127,15z/data=!4m6!3m5!1s0x128f6be879a23a1b:0xe6447a444c4a538c!8m2!3d36.2611387!4d2.7556532"
+                target="_blank"
+                rel="noopener"
+                data-fr="Google Maps"
+                data-ar="خرائط Google"
+              >
+                Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="map-panel">
+            <iframe
+              class="map-frame"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=36.2611387,2.7556532&z=16&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-fr="© 2026 Cabinet dentaire Dr Mekhtiche — Médéa, Algérie" data-ar="© 2026 عيادة طب الأسنان د. مختيش — المدية، الجزائر">
+        © 2026 Cabinet dentaire Dr Mekhtiche — Médéa, Algérie
+      </span>
+      <div class="footer-links">
+        <a href="tel:0553298721"><span class="phone-ltr" dir="ltr">0553 29 87 21</span></a>
+        <a href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">Facebook: @drmekhtiche</a>
+        <span><span class="phone-ltr" dir="ltr">7Q64+F7</span> Médéa</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeOnBackdrop(event)">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <h3 data-fr="Demande de rendez-vous" data-ar="طلب حجز موعد">Demande de rendez-vous</h3>
+        <button class="close-btn" onclick="closeModal()">✕</button>
+      </div>
+      <form id="rdvForm">
+        <div class="field">
+          <label data-fr="Nom et prénom" data-ar="الاسم واللقب">Nom et prénom</label>
+          <input type="text" required placeholder="Ex: Lina Rahmani" />
+        </div>
+        <div class="field">
+          <label data-fr="Téléphone" data-ar="رقم الهاتف">Téléphone</label>
+          <input type="tel" required placeholder="0553 29 87 21" dir="ltr" />
+        </div>
+        <div class="field">
+          <label data-fr="Spécialité souhaitée" data-ar="التخصص المطلوب">Spécialité souhaitée</label>
+          <select>
+            <option data-fr="Consultation & bilan" data-ar="فحص وتشخيص">Consultation & bilan</option>
+            <option data-fr="Orthodontie (enfants / adultes)" data-ar="تقويم الأسنان (أطفال / كبار)">Orthodontie (enfants / adultes)</option>
+            <option data-fr="Esthétique dentaire" data-ar="تجميل الأسنان">Esthétique dentaire</option>
+            <option data-fr="Maladies de la bouche et des gencives" data-ar="علاج أمراض الفم واللثة">Maladies de la bouche et des gencives</option>
+            <option data-fr="Soins dentaires & prothèses fixes" data-ar="علاج الأسنان والتركيبات الثابتة">Soins dentaires & prothèses fixes</option>
+          </select>
+        </div>
+        <div class="field">
+          <label data-fr="Date souhaitée" data-ar="التاريخ المفضل">Date souhaitée</label>
+          <input type="date" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;" data-fr="Envoyer la demande" data-ar="إرسال الطلب">
+          Envoyer la demande
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">
+    <span data-fr="Demande enregistrée ! Appelez le" data-ar="تم تسجيل الطلب! اتصل بالرقم">
+      Demande enregistrée ! Appelez le
+    </span>
+    <span class="phone-ltr" dir="ltr">0553 29 87 21</span>
+    <span data-fr="ou écrivez sur" data-ar="أو راسلنا عبر">ou écrivez sur</span>
+    <a href="https://www.facebook.com/drmekhtiche" target="_blank" rel="noopener">Facebook</a>.
+  </div>
+
+  <script>
+    let lang = 'fr';
+    const toggle = document.getElementById('langToggle');
+    const progressBar = document.getElementById('progressBar');
+
+    window.addEventListener('scroll', () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    });
+
+    toggle.addEventListener('click', () => {
+      lang = lang === 'fr' ? 'ar' : 'fr';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.body.classList.toggle('rtl', lang === 'ar');
+      toggle.textContent = lang === 'fr' ? 'عربي' : 'FR';
+
+      document.querySelectorAll('[data-fr][data-ar]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+    });
+
+    function openModal() {
+      document.getElementById('modalBackdrop').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalBackdrop').classList.remove('open');
+    }
+
+    function closeOnBackdrop(e) {
+      if (e.target.id === 'modalBackdrop') closeModal();
+    }
+
+    document.getElementById('rdvForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      closeModal();
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 5000);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
